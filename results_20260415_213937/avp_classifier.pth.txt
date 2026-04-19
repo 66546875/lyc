@@ -1,0 +1,4 @@
+文件包含的键: dict_keys(['model_state_dict', 'config', 'metrics', 'features_shape'])
+模型配置: {'device': device(type='cpu'), 'batch_size': 16, 'learning_rate': 0.0001, 'epochs': 30, 'test_size': 0.2, 'hidden_dims': [512, 256, 128], 'dropout_rate': 0.3, 'weight_decay': 1e-05, 'pooling_method': 'mean', 'esm_model': 'esm2_t12_35M_UR50D', 'use_class_weight': True}
+性能指标: {'Accuracy': 0.9067431850789096, 'Precision': 0.7372781065088757, 'Sensitivity(Recall)': 0.9425113464447806, 'Specificity': np.float64(0.8956276445698167), 'F1-Score': 0.8273572377158035, 'MCC': 0.7755963647078805, 'AUC': 0.9738759711425823, 'AUPRC': 0.9211084791443582, 'TN': np.int64(1905), 'FP': np.int64(222), 'FN': np.int64(38), 'TP': np.int64(623)}
+特征维度: (13939, 480)

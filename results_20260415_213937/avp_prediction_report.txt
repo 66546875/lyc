@@ -1,0 +1,57 @@
+============================================================
+抗癌肽预测结果报告
+============================================================
+
+1. 数据集信息:
+   文件: ./main dataset/544p+544n.fasta
+     样本数: 1088
+     正样本: 544
+     负样本: 544
+   文件: ./main dataset/firstStage.faa
+     样本数: 12851
+     正样本: 2762
+     负样本: 10089
+
+   总计: 13939个样本
+   正样本(AVP): 3306 (23.72%)
+   负样本: 10633 (76.28%)
+
+2. 最佳模型性能:
+   Accuracy: 0.9067
+   Precision: 0.7373
+   Sensitivity(Recall): 0.9425
+   Specificity: 0.8956
+   F1-Score: 0.8274
+   MCC: 0.7756
+   AUC: 0.9739
+   AUPRC: 0.9211
+
+3. 交叉验证结果:
+   完成折数: 5/5
+   Accuracy: 0.9037
+   Precision: 0.7345
+   Sensitivity(Recall): 0.9325
+   Specificity: 0.8948
+   F1-Score: 0.8215
+   MCC: 0.7672
+   AUC: 0.9692
+   AUPRC: 0.9186
+
+4. 交叉验证详情:
+   第1折: 完成, AUC=0.9679, F1=0.8058
+   第2折: 完成, AUC=0.9674, F1=0.8153
+   第3折: 完成, AUC=0.9762, F1=0.8327
+   第4折: 完成, AUC=0.9624, F1=0.8055
+   第5折: 完成, AUC=0.9723, F1=0.8483
+
+5. 结果文件位置:
+   所有结果保存在目录: results_20260415_213937
+   包含文件:
+     - avp_prediction_report.txt (本报告)
+     - avp_classifier.pth (模型文件)
+     - confusion_matrix.png (混淆矩阵)
+     - performance_curves.png (性能曲线)
+     - baseline_comparison.png (基线对比)
+     - cv_fold_metrics.csv (交叉验证详细指标)
+     - cv_fold_info.csv (交叉验证状态信息)
+     - ablation_results.csv (消融实验结果)
